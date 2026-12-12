@@ -28,10 +28,6 @@ If there is no split near blood
 Help tank clear<br>
 If there is more than 1 puzzle near berz split (if berz is clear split near blood)
 Help puzzle tooks longer then help tank clear
-<>
-<>
-<>
-
 
 
 >**Mage**
@@ -55,11 +51,6 @@ Clear right and mob near entrance and mid (aka crypt)
 
 Do secrets near the blood
 Blood camp
-<>
-<>
-<>
-
-
 
 >**Healer**
 
@@ -79,9 +70,7 @@ rush to the next room near last then do secrets and do puzzle near the fairy roo
 ### if the room connect to blood >>couple of small rooms and no split is connect to it
 after opening the blood room
 leap to berserker and help with him
-<>
-<>
-<>
+
 >**Tank**
 
 ### Goal
@@ -92,9 +81,6 @@ leap to berserker and help with him
 **Finish the puzzle near the first room**<br>
 **Clear split near the spawn and split left by berserker**
 **If archer helping your spawn split go help berserker**
-<>
-<>
-<>
 
 >**Berserker**
 
@@ -106,6 +92,3 @@ leap to berserker and help with him
 **Clear with br team in the first few rooms**
 **Look for unopend split entrance near the br split**<br>
 **Clear and getting secrets on this split**
-<>
-<>
-<>
